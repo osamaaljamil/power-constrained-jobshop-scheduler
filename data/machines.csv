@@ -1,0 +1,4 @@
+machine_id,name,idle_kw,processing_kw,startup_spike_kw,data_status,source,source_label
+M1,Induction Heater,3.0,45.0,15.0,unverified,Assumed 3-machine auto-parts cell placeholder,assumed
+M2,Heat-Treatment Furnace,8.0,35.0,12.0,unverified,Assumed 3-machine auto-parts cell placeholder,assumed
+M3,CNC Machining Center,2.0,18.0,6.0,unverified,Assumed 3-machine auto-parts cell placeholder,assumed

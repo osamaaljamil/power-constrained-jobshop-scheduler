@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "power-constrained-jobshop-scheduler"
+version = "0.2.0"
+description = "Deterministic OR-Tools CP-SAT job-shop scheduler under TOU/spot electricity tariffs and plant kW caps."
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.11"
+dependencies = [
+    "ortools>=9.11,<10.0",
+    "pandas>=2.0,<3.0",
+    "numpy>=1.26,<3.0",
+    "openpyxl>=3.1,<4.0",
+    "matplotlib>=3.6,<4.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0,<10.0"]
+
+[project.scripts]
+pcs-schedule = "src.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["src*"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]

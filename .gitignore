@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+.venv/
+venv/
+
+# Generated run outputs (keep tracked data/ and config/)
+output/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

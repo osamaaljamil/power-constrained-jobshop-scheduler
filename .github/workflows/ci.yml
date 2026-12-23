@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  push:
+    branches: [main, master]
+  pull_request:
+    branches: [main, master]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12"]
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run pytest suite (Stage 1 + Stage 2 + CLI)
+        run: pytest -v
+
+      - name: CLI smoke test (real DE-LU hourly CSV + determinism check)
+        run: |
+          python -m src.cli run \
+            --tariff config/tariff_eu_delu.json \
+            --cap 120 \
+            --load 40 \
+            --seed 1001 \
+            --det-time 2.0 \
+            --verify-determinism \
+            --out-dir output/ci_smoke

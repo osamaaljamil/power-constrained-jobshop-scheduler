@@ -1,0 +1,23 @@
+{
+  "currency": "BDT",
+  "verified": true,
+  "voltage_class": "33 kV (HT-3)",
+  "source": "BERC retail tariff notice, 3 June 2026, effective from June 2026 bill month (berc.org.bd)",
+  "source_label": "official",
+  "notes": "33 kV industry (HT-3) rates. NOT applicable to a 120 kW plant (33 kV is for loads above 5 MW); kept to reproduce earlier experiments. Real HT billing uses max(recorded demand, 80% of sanctioned load), which this file does not model.",
+  "slot_minutes": 15,
+  "peak_start_hour": 17,
+  "peak_end_hour": 23,
+  "peak_rate_per_kwh": 15.93,
+  "off_peak_rate_per_kwh": 11.47,
+  "demand_charge_mode": "sanctioned_fixed",
+  "demand_charge_per_kw_month": 90.0,
+  "demand_charge_source": "BERC retail tariff notice, 3 June 2026, effective from June 2026 bill month (berc.org.bd); unit is BDT per kW per month",
+  "demand_charge_label": "official",
+  "sanctioned_load_kw": 120.0,
+  "sanctioned_load_verified": false,
+  "sanctioned_load_source": "Assumed 3-machine auto-parts cell sanctioned load (120 kW)",
+  "sanctioned_load_label": "assumed",
+  "power_factor": 1.0,
+  "power_factor_label": "assumed"
+}

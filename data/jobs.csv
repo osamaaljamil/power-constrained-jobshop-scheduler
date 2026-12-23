@@ -1,0 +1,11 @@
+job_id,part_name,weight,release_slot,due_slot
+J01,Drive Shaft,3,92,172
+J02,Gear Blank,3,49,143
+J03,Axle Hub,1,11,97
+J04,Camshaft,1,74,178
+J05,Crank Pin,1,59,167
+J06,Wheel Hub,1,97,173
+J07,Bevel Pinion,2,116,202
+J08,Clutch Flange,2,41,125
+J09,Front Spindle,2,90,168
+J10,Connecting Rod,1,171,288
